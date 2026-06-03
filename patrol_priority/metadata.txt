@@ -1,0 +1,17 @@
+[general]
+name=PatrolPriority
+qgisMinimumVersion=3.16
+description=Smart patrol allocation for operational commanders. Combines crime history, lighting, transport, population density and camera coverage into actionable patrol priority maps.
+version=1.0.0
+author=Crime Analysis Unit - Córdoba
+email=analisis@policia.cba.gov.ar
+about=PatrolPriority generates a composite risk score per police district by crossing multiple spatial layers: public lighting coverage, urban transport routes/stops, population density, security cameras and georeferenced crime events. The output is a priority ranking with traffic-light classification (HIGH / MEDIUM / LOW) designed for pre-shift briefings. Exportable as PDF and Excel reports.
+tracker=https://github.com/crimeanalysis-cba/PatrolPriority/issues
+repository=https://github.com/crimeanalysis-cba/PatrolPriority
+tags=crime analysis,patrol,public safety,risk score,spatial analysis,police
+homepage=https://github.com/crimeanalysis-cba/PatrolPriority
+category=Plugins
+icon=icons/patrol_priority.png
+experimental=False
+deprecated=False
+changelog=1.0.0 - Initial release
